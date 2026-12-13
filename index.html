@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Skeleton</title>
+
+<link rel="icon" href="https://raw.githubusercontent.com/IMAGESARCH/EMaster/refs/heads/main/EMaster.png">
+
+<link href="https://fonts.cdnfonts.com/css/product-sans" rel="stylesheet">
+
+<style>
+
+
+/*
+==================================================
+ESTRUCTURA VISUAL
+==================================================
+*/
+
+html {
+  min-height: 100%;
+  background-color: #333333;
+  color: #000000;
+  color-scheme: light;
+
+  transition:
+    background-color 1.5s ease-in-out,
+    color 1.5s ease-in-out;
+}
+
+body {
+  font-family: 'Product Sans', sans-serif;
+  padding: 20px;
+  color: inherit;
+  padding-top: 50px;
+  transition: color 1.5s ease-in-out;
+}
+
+html.modo-oscuro {
+  color: #ffffff;
+  color-scheme: dark;
+}
+
+html.modo-claro {
+  color: #000000;
+  color-scheme: light;
+}
+
+#controlTema {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+:root {
+    --glass-switch-on: #2196f3;
+}
+
+.textoTema {
+    text-align: center;
+    font-size: 11px;
+    font-family: 'Product Sans', sans-serif;
+    color: inherit;
+    margin-top: 5px;
+    opacity: 0.75;
+}
+
+/*
+==================================================
+TÍTULO
+==================================================
+*/
+
+h2 {
+
+    margin-bottom:
+        0px;
+
+    text-align:
+        center;
+
+}
+
+
+/*
+==================================================
+CÍRCULO
+==================================================
+*/
+
+#circulo-aspecto {
+
+    width:
+        30px;
+
+    height:
+        30px;
+
+    border-radius:
+        50%;
+
+    background-color:
+        grey;
+
+    transition:
+        background-color 0.5s ease;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    font-weight:
+        bold;
+
+    color:
+        white;
+
+    position:
+        relative;
+
+}
+
+
+/*
+==================================================
+CARGA
+==================================================
+*/
+
+.loading {
+
+    animation:
+        pulse 1s infinite;
+
+}
+
+
+@keyframes pulse {
+
+    0% {
+
+        opacity:
+            0.5;
+
+    }
+
+    50% {
+
+        opacity:
+            1;
+
+    }
+
+    100% {
+
+        opacity:
+            0.5;
+
+    }
+
+}
+
+
+/*
+==================================================
+ERROR
+==================================================
+*/
+
+.error {
+
+    background-color:
+        #555 !important;
+
+    animation:
+        none;
+
+    position:
+        relative;
+
+}
+
+
+.error::after {
+
+    content:
+        "";
+
+    position:
+        absolute;
+
+    top:
+        50%;
+
+    left:
+        50%;
+
+    transform:
+        translate(-50%, -50%);
+
+    width:
+        20px;
+
+    height:
+        20px;
+
+    background-image:
+
+        url(
+            'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white"><line x1="4" y1="4" x2="20" y2="20" stroke="white" stroke-width="2"/><line x1="20" y1="4" x2="4" y2="20" stroke="white" stroke-width="2"/></svg>'
+        );
+
+    background-size:
+        contain;
+
+    background-repeat:
+        no-repeat;
+
+}
+
+
+/*
+==================================================
+TEXTO
+==================================================
+*/
+
+h6 {
+
+    text-align:
+        justify;
+
+}
+
+
+h5 {
+
+    text-align:
+        justify;
+
+}
+
+#circulo-aspecto {
+    margin: 20px auto;
+}
+
+/* AD */
+
+    .mini-browser {
+      width: 300px;
+      height: 250px;
+      border: 1px solid #ccc;
+      overflow: hidden;
+    }
+
+    .mini-browser iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+    
+
+.contenedor-script {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contenedor-script summary {
+    width: 100%;
+    text-align: center;
+    cursor: pointer;
+    user-select: none;
+    list-style-position: inside;
+    padding: 10px;
+    color: gray;
+}
+
+.contenedor-script summary::marker {
+    color: gray;
+}
+
+.contenedor-script summary::after {
+    content: "Ocultar publicidad";
+}
+
+.contenedor-script:not([open]) summary::after {
+    content: "Mostrar publicidad";
+}
+
+.contenido-script {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+/* ad */
+</style>
+
+<style>.ts-sk-root { --ts-sk-color: #555555; background: #333333; }
+.ts-sk-root, .ts-sk-root * { box-sizing: border-box; }
+.ts-sk-root *::before, .ts-sk-root *::after { visibility: hidden !important; }
+.ts-sk-text { color: transparent !important; background-color: var(--ts-sk-color) !important; background-repeat: no-repeat !important; box-decoration-break: clone; -webkit-box-decoration-break: clone; user-select: none; }
+.ts-sk-lines { display: inline; }
+.ts-sk-line { display: inline-block; max-width: 100%; vertical-align: -0.12em; background-color: var(--ts-sk-color) !important; background-repeat: no-repeat !important; user-select: none; }
+.ts-sk-surface { color: transparent !important; background-color: var(--ts-sk-color) !important; background-repeat: no-repeat !important; border-color: transparent !important; box-shadow: none !important; pointer-events: none !important; user-select: none; }
+.ts-sk-text, .ts-sk-line { border-radius: 4px; }
+.ts-sk-text, .ts-sk-line, .ts-sk-surface { animation: ts-sk-pulse 1.25s ease-in-out infinite; }
+@keyframes ts-sk-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .48; } }</style></head><body class="ts-sk-root">
+
+    <div id="controlTema">
+  <glass-switch id="interruptorTema"></glass-switch>
+    <div class="textoTema"><span class="ts-sk-lines" aria-hidden="true" data-nosnippet=""><span class="ts-sk-line" style="width:63px;height:9px;"></span></span></div>
+    </div>
+
+<h2><span class="ts-sk-lines" aria-hidden="true" data-nosnippet=""><span class="ts-sk-line" style="width:478px;height:20px;"></span></span></h2>
+
+
+<h6><span class="ts-sk-lines" aria-hidden="true" data-nosnippet=""><span class="ts-sk-line" style="width:1225px;height:9px;"></span><br><span class="ts-sk-line" style="width:1225px;height:9px;"></span><br><span class="ts-sk-line" style="width:1225px;height:9px;"></span><br><span class="ts-sk-line" style="width:1225px;height:9px;"></span><br><span class="ts-sk-line" style="width:1225px;height:9px;"></span><br><span class="ts-sk-line" style="width:175px;height:9px;"></span></span></h6>
+
+
+<div id="circulo-aspecto" class="loading ts-sk-surface" aria-hidden="true" tabindex="-1" style="color:transparent!important;background-color:#555555!important;border-color:transparent!important;box-shadow:none!important;background-image:none!important;"></div>
+
+</body></html>
